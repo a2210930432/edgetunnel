@@ -3,6 +3,7 @@ main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 minify = true
+compatibility_flags = ["nodejs_compat"]
 
 [[kv_namespaces]]
 binding = "KV"			#KV绑定名默认不可修改
